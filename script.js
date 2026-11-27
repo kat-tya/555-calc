@@ -1,3 +1,5 @@
+        let duty = 0;
+        
         function calcLunch(items) {
             let LunchCost = 0;
             for (let item of items) {
@@ -64,6 +66,9 @@
 
             let D = ((Ra3*unitRa3+Rb3*unitRb3)/(Ra3*unitRa3+2*Rb3*unitRb3)).toFixed(2);
             console.log(D);
+            duty = D*100;
+            let plot = document.querySelector("#sketch-container");
+            plot.style.visibility = "visible";
 
             results2.textContent = `Duty cycle is ${100*D} %`;
         }
